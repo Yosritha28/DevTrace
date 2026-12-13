@@ -124,3 +124,5 @@ DevTrace was developed as a MERN-stack Software Developer Intern assessment proj
 
 Yosritha  
 GitHub: [Yosritha28](https://github.com/Yosritha28)
+
+Project Repository: [DevTrace](https://github.com/Yosritha28/DevTrace.git)
