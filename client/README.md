@@ -147,6 +147,6 @@ The project focuses on building a functional MERN-stack application with an intu
 
 **Yosritha**
 
-GitHub: [Yosritha28](https://github.com/Yosritha28)
+<!-- GitHub: [Yosritha28](https://github.com/Yosritha28) -->
 
-Project Repository: [DevTrace](https://github.com/Yosritha28/DevTrace)
+GitHub Project Repository: [DevTrace](https://github.com/Yosritha28/DevTrace)
